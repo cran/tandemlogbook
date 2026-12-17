@@ -1,0 +1,25 @@
+Package: tandemlogbook
+Title: 'SAS' Log as a Table
+Version: 0.1.1
+Authors@R: c(
+    person("Mehar Pratap", "Singh", , "meharpratap.singh@procogia.com", role = c("aut", "cre")),
+    person("ProCogia", role = c("cph", "fnd"))
+  )
+Description: Reads a 'SAS' log into a data frame with one row per line: its type
+    (ERROR, WARNING, NOTE, source echo, macro trace and so on), message code,
+    'SAS' step, program line number and text. Lists errors, warnings and
+    notable notes as one row per message.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.1)
+Imports: utils
+Suggests: testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.1.1
+NeedsCompilation: no
+Packaged: 2026-11-22 21:35:52 UTC; Admin
+Author: Mehar Pratap Singh [aut, cre],
+  ProCogia [cph, fnd]
+Maintainer: Mehar Pratap Singh <meharpratap.singh@procogia.com>
+Repository: CRAN
+Date/Publication: 2026-12-17 13:00:29 UTC

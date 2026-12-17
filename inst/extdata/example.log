@@ -1,0 +1,81 @@
+﻿1                                           The SAS System               18:01 Friday, August 30, 2013
+
+WARNING: One or more libraries specified in the concatenated library SASHELP
+WARNING: do not exist.  These libraries were removed from the concatenation.
+NOTE: SAS initialization used:
+      real time           0.55 seconds
+      cpu time            0.42 seconds
+
+1          data scores;
+2            length name $8;
+3            input name $ score;
+4            total = score + bonus;
+5            half = score / 0;
+6            datalines;
+
+NOTE: Variable bonus is uninitialized.
+NOTE: Division by zero detected at line 5 column 16.
+NOTE: Invalid data for score in line 9 5-7.
+RULE:      ----+----1----+----2----+----3----+----4----+----5----+----6----+----7----+----8
+9          Bob  abc
+name=Bob score=. bonus=. total=. half=. _ERROR_=1 _N_=2
+NOTE: Missing values were generated as a result of performing an operation on missing values.
+      Each place is given by: (Number of times) at (Line):(Column).
+      3 at 4:17
+NOTE: Mathematical operations could not be performed at the following places. The results of the
+      operations have been set to missing values.
+      Each place is given by: (Number of times) at (Line):(Column).
+      3 at 5:16
+NOTE: The data set WORK.SCORES has 3 observations and 5 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+
+
+11         ;
+12         
+13         proc iml;
+NOTE: IML Ready
+14         upper=critvalue*stfract##&rho;
+                                    _
+                                    22
+                                    76
+WARNING: Apparent symbolic reference RHO not resolved.
+ERROR 22-322: Syntax error, expecting one of the following: a name, a quoted string,
+              a numeric constant, a datetime constant, a missing value.
+
+ERROR 76-322: Syntax error, statement will be ignored.
+
+15         do t1=0 to nn[1]-n[i,1]; do t2=0 to nn[2]-n[i,2]; t[1]=t1;
+15       !  t[2]=t2;
+2                                           The SAS System               18:01 Friday, August 30, 2013
+
+16         Appendix
+           ________
+           1
+WARNING 1-322: Assuming the symbol APPEND was misspelled as Appendix.
+
+17         read all var _all_ into fraction;
+ERROR: No data set is currently open for input.
+
+ statement : READ at line 17 column 1
+18         quit;
+NOTE: Exiting IML.
+NOTE: PROCEDURE IML used (Total process time):
+      real time           0.03 seconds
+      cpu time            0.01 seconds
+
+19         %mp_createwebservice(name=sasrap)
+           _
+           180
+WARNING: Apparent invocation of macro MP_CREATEWEBSERVICE not resolved.
+
+ERROR 180-322: Statement is not valid or it is used out of proper order.
+
+ERROR: Errors printed on pages 1,2.
+
+NOTE: SAS Institute Inc., SAS Campus Drive, Cary, NC USA 27513-2414
+NOTE: The SAS System used:
+      real time           4.20 seconds
+      cpu time            0.56 seconds
+

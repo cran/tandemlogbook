@@ -1,0 +1,12 @@
+75b016fb2d13e1d36a43f208d177f3c6 *DESCRIPTION
+e44858eb7aaa707ab3720c08c2bdab26 *LICENSE
+6be11142ee384dc9fee4ad07b1cbf2af *NAMESPACE
+73100e01f026dedacaec7350f60a9c40 *R/logbook.R
+83d12a128f1df14cea9b140cd00d0cec *R/parse.R
+cbd29e2e861bc6d6ac2cd2712a17dd24 *inst/extdata/example.log
+d08bd04e127fa3d8ab6bd84b1b5a3c99 *inst/extdata/note_rules.csv
+0c0497dcdd7cb60a18c9dad62103215c *man/log_issues.Rd
+656aacf5125d8a51f508da6e2e9b74e6 *man/note_rules.Rd
+08247f184d51b5ff125beab84aafef44 *man/read_log.Rd
+bfc2b8cc63c38a59ca62d62d65e5ccb7 *tests/testthat.R
+d10ea03b21582912d8bb2c7e28a652c1 *tests/testthat/test-logbook.R
